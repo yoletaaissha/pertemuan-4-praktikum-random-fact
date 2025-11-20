@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Useless Facts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-black min-h-screen flex items-center justify-center p-6">
+    <div class="bg-white shadow-xl rounded-3xl p-10 max-w-lg w-full border border-black/10">
+        <h1 class="text-3xl font-extrabold text-center mb-6 text-red-700">Random Useless Facts</h1>
+        <div id="card" class="bg-white border border-black/20 shadow-md rounded-2xl p-6 mb-6 text-center">
+            <p id="fact" class="text-lg font-medium">Yoleta Aisha Suka Gitar.</p>
+        </div>
+        <button id="newFactBtn" class="w-full py-3 rounded-xl bg-red-700 text-white font-semibold hover:bg-red-800 active:scale-95 transition">Get Another Random Fact</button>
+    </div>
+
+    <script>
+        const facts = [
+            "Koala tidur hingga 22 jam sehari.",
+            "Pisang itu beri, tapi stroberi bukan.",
+            "Telinga manusia tidak pernah berhenti tumbuh.",
+            "Semut tidak bisa tidur.",
+            "Kucing bisa bermimpi saat tidur."
+        ];
+
+        document.getElementById("newFactBtn").addEventListener("click", () => {
+            const randomFact = facts[Math.floor(Math.random() * facts.length)];
+            document.getElementById("fact").textContent = randomFact;
+        });
+    </script>
+</body>
+</html>
